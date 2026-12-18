@@ -1,18 +1,17 @@
 class OpcuaModeler < Formula
   desc "YAML-driven authoring OPC UA information model tools suite"
   homepage "https://www.sterfive.com/product/opcua-modeler"
-  url "https://deploy.sterfive.com/downloads/opcua-modeler/opcua-modeler-v2.32.2.tar.gz"
-  sha256 "51efc0fbe2a355c7b795ab05c7ab63043ad861fb10839a7ee79cb43f1b7f47bd"
-  version "2.32.2"
+  url "https://deploy.sterfive.com/downloads/opcua-modeler/opcua-modeler-v2.32.3.tar.gz"
+  sha256 "1d458450cdacef9fe348bbea73c788ac3dee4ae9199dadb5d30f487ef39f488a"
   license :cannot_represent
 
-  depends_on "node@22"
+  depends_on "node@24"
 
   def install
     libexec.install Dir["*"]
     (bin/"opcua-modeler").write <<~SH
       #!/bin/bash
-      exec "#{Formula["node@22"].opt_bin}/node" "#{libexec}/node_modules/@sterfive/opcua-modeler/opcua-modeler.js" "$@"
+      exec "#{formula_opt_bin("node@24")}/node" "#{libexec}/node_modules/@sterfive/opcua-modeler/opcua-modeler.js" "$@"
     SH
     chmod 0555, bin/"opcua-modeler"
   end
