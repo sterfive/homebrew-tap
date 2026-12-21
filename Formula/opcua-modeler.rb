@@ -1,8 +1,8 @@
 class OpcuaModeler < Formula
   desc "YAML-driven authoring OPC UA information model tools suite"
   homepage "https://www.sterfive.com/product/opcua-modeler"
-  url "https://deploy.sterfive.com/downloads/opcua-modeler/opcua-modeler-v2.33.0.tar.gz"
-  sha256 "7ed802a0077ab4a914623d3af470f1a4f24fae224161abc4d24f184cbaabb7f8"
+  url "https://deploy.sterfive.com/downloads/opcua-modeler/opcua-modeler-v2.33.1.tar.gz"
+  sha256 "b27a196b80b528041530d88b4ac4f345235e9d81522c16d68d028b879b112591"
   license :cannot_represent
 
   depends_on "node@24"
