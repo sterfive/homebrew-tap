@@ -1,8 +1,8 @@
 class OpcuaCommander < Formula
   desc "Terminal client to explore, monitor and control OPC UA servers"
   homepage "https://github.com/node-opcua/opcua-commander"
-  url "https://registry.npmjs.org/opcua-commander/-/opcua-commander-1.5.0.tgz"
-  sha256 "a06fba598407ce733867472e581efbba1b1d84eed2aa3e5403741c9427f85fd9"
+  url "https://registry.npmjs.org/opcua-commander/-/opcua-commander-1.5.1.tgz"
+  sha256 "dea7f4831b0192ecad9bf8c69da7577adca7d5fa4fc8e45c9a7922275adcffd3"
   license "MIT"
 
   livecheck do
