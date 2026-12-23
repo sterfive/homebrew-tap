@@ -1,8 +1,8 @@
 class OpcuaToolbox < Formula
   desc "swiss army knife for OPCUA"
   homepage "https://www.sterfive.com/product/opcua-toolbox"
-  url "https://deploy.sterfive.com/downloads/opcua-toolbox/opcua-toolbox-v2.23.1.tar.gz"
-  sha256 "6389de8f9db77c858a8d2d11774c7939b971da011fb8acb592cd507ad6cba0a5"
+  url "https://deploy.sterfive.com/downloads/opcua-toolbox/opcua-toolbox-v2.24.0.tar.gz"
+  sha256 "60969e6ea2350596ab02927ab52cb4b16a4c82ecc40bf460e10754ea6248bdf6"
   license :cannot_represent
 
   depends_on "node@24"
